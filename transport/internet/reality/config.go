@@ -19,10 +19,11 @@ func (c *Config) GetREALITYConfig() *reality.Config {
 	config := &reality.Config{
 		DialContext: dialer.DialContext,
 
-		Show: c.Show,
-		Type: c.Type,
-		Dest: c.Dest,
-		Xver: byte(c.Xver),
+		Show:         c.Show,
+		RequireMlkem: c.RequireMlkem,
+		Type:         c.Type,
+		Dest:         c.Dest,
+		Xver:         byte(c.Xver),
 
 		MinClientVer: c.MinClientVer,
 		MaxClientVer: c.MaxClientVer,
