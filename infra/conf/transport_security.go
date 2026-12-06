@@ -25,6 +25,7 @@ type LimitFallback struct {
 }
 
 type REALITYConfig struct {
+	RequireMlkem bool            `json:"requireMlkem"`
 	MasterKeyLog string          `json:"masterKeyLog"`
 	Show         bool            `json:"show"`
 	Target       json.RawMessage `json:"target"`
@@ -55,6 +56,7 @@ func (c *REALITYConfig) Build() (proto.Message, error) {
 	config := new(reality.Config)
 	config.MasterKeyLog = c.MasterKeyLog
 	config.Show = c.Show
+	config.RequireMlkem = c.RequireMlkem
 	var err error
 	if c.Target != nil {
 		c.Dest = c.Target

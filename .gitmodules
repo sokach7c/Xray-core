@@ -1,0 +1,3 @@
+[submodule "reality"]
+	path = reality
+	url = git@github.com:sokach7c/REALITY.git
